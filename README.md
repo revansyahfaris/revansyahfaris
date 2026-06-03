@@ -1,12 +1,12 @@
-# Halo semuanya! Saya Muhammad Faris Revansyah 👋
+# Hi there! I'm Muhammad Faris Revansyah 👋
 
-Saya adalah mahasiswa Teknik Komputer yang bergerak di persimpangan antara **Sistem Tertanam (Embedded Systems)**, **Kecerdasan Buatan (AI/Computer Vision/LLM)**, **Pengembangan Perangkat Lunak (Full-Stack Web)** dan, **Multimedia (Game Development/Interactive Design**). Saya menggabungkan logika pemrograman yang kuat dengan estetika visual yang presisi untuk membangun solusi teknologi yang berdampak.
+I am a Computer Engineering student working at the intersection of **Embedded Systems**, **Artificial Intelligence (AI/Computer Vision/LLMs)**, **Full-Stack Web Development**, and **Multimedia (Game Development/Interactive Design)**. I combine strong system analysis, requirement gathering, and precise system synthesis to architect efficient, well-structured, and visually compelling technological solutions.
 
 ---
 
-## 🛠️ Keahlian & Tech Stack
+## 🛠️ Skills & Tech Stack
 
-### 💻 Bahasa Pemrograman & Scripting
+### 💻 Programming & Scripting Languages
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -26,14 +26,14 @@ Saya adalah mahasiswa Teknik Komputer yang bergerak di persimpangan antara **Sis
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-### 🧠 AI, Machine Learning & Local LLM
+### 🧠 AI, Machine Learning & Local LLMs
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=ultralytics&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-8A2BE2?style=flat-square&logo=stablediffusion&logoColor=white)
 
-### 🎛️ Hardware, Network & Infrastruktur
+### 🎛️ Hardware, Network & Infrastructure
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Cisco CLI](https://img.shields.io/badge/Cisco_CLI-1Y8576?style=flat-square&logo=cisco&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -46,7 +46,7 @@ Saya adalah mahasiswa Teknik Komputer yang bergerak di persimpangan antara **Sis
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-### 🎨 Desain Kreatif, UI/UX & Media
+### 🎨 Creative Design, UI/UX & Media
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=black)
 ![Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-EA37FE?style=flat-square&logo=adobe-premiere-pro&logoColor=black)
@@ -55,18 +55,18 @@ Saya adalah mahasiswa Teknik Komputer yang bergerak di persimpangan antara **Sis
 
 ---
 
-## 📊 Statistik GitHub
+## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="Statistik Faris" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Bahasa Populer" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=revansyahfaris&show_icons=true&theme=tokyonight" alt="Faris's GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revansyahfaris&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
 </p>
 
 ---
 
-## 💬 Mari Berdiskusi Mengenai:
-*   Integrasi hardware dengan kecerdasan buatan (*Edge AI / Computer Vision / LLM*).
-*   Arsitektur Full-Stack Web modern.
-*   Desain UI/UX, *world-building* naratif, atau estetika visual.
+## 💬 Let's Connect & Discuss:
+* Hardware integration with artificial intelligence (*Edge AI / Computer Vision / Local LLMs*).
+* Modern Full-Stack Web architectures and system designs.
+* UI/UX Design, narrative world-building, or visual aesthetics.
 
-📬 **Hubungi Saya:** [LinkedIn](https://www.linkedin.com/in/muhammad-faris-revansyah/) | [Email](mailto:farisrevan13@domain.com)
+📬 **Reach Me At:** [LinkedIn](https://www.linkedin.com/in/muhammad-faris-revansyah/) | [Email](mailto:farisrevan13@domain.com)
